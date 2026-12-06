@@ -464,6 +464,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libformatter \
+    libformatter_mtk \
     libged \
     libgpu_aux \
     libgpud \
@@ -873,7 +874,7 @@ PRODUCT_PACKAGES += \
     libkmsetkey \
     libmml \
     libmnetlink_v104 \
-    libmnl \
+    libmnl_mtk \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
     libmvpu_config_data \
