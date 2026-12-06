@@ -2185,7 +2185,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libformatter",
+    name: "libformatter_mtk",
     owner: "infinix",
     strip: {
         none: true,
@@ -2193,7 +2193,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libformatter.so",
+                "proprietary/vendor/lib/libformatter_mtk.so",
             ],
             shared_libs: [
                 "libion_mtk",
@@ -2210,19 +2210,6 @@ cc_prebuilt_library_shared {
                 "libdl",
             ],
         },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libformatter_mtk",
-    owner: "infinix",
-    strip: {
-        none: true,
-    },
-    target: {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libformatter_mtk.so",
@@ -2243,7 +2230,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }

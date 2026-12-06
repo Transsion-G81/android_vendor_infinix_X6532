@@ -463,7 +463,6 @@ PRODUCT_PACKAGES += \
     libcustom_nvram \
     libfgauge_gm30 \
     libfile_op \
-    libformatter \
     libformatter_mtk \
     libged \
     libgpu_aux \
